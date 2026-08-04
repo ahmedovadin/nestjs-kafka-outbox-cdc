@@ -1,0 +1,30 @@
+{
+  "name": "inventory-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inventory service",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev --name init"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.3.8",
+    "@nestjs/core": "^10.3.8",
+    "@nestjs/microservices": "^10.3.8",
+    "@nestjs/platform-express": "^10.3.8",
+    "@prisma/client": "^5.14.0",
+    "kafkajs": "^2.2.4",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.3.2",
+    "@types/node": "^20.12.7",
+    "prisma": "^5.14.0",
+    "typescript": "^5.4.5"
+  }
+}
